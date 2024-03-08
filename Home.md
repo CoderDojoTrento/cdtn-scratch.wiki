@@ -1,6 +1,11 @@
 Welcome to the osep_web_serial wiki!
 
 
+node 16
+
+
+weirdly, npm install was looking for *all* dirs in ~/   !!
+
 TODO: 
 
 1. build, nvm/node version?
